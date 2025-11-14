@@ -133,10 +133,7 @@ A recording demonstrating a successful run is included in this repository.
 
 A short video demonstrating the successful execution of the project:
 
-👉 (Insert your video link here after upload)
-Example:
-
-https://github.com/EyalHefer/lead-automation-ts/blob/main/media/run-demo.mp4
+👉 https://www.youtube.com/watch?v=-yIASaQy-aU
 
 ✅ Status
 
