@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "Noa",
+    "Email": "noa@example.com",
+    "Source": "FB",
+    "Budget": 700,
+    "Priority": "Low"
+  },
+  {
+    "Name": "Avi",
+    "Email": "avi@example.com",
+    "Source": "Google",
+    "Budget": 1500,
+    "Priority": "Medium"
+  },
+  {
+    "Name": "Dana",
+    "Email": "dana@example.com",
+    "Source": "LinkedIn",
+    "Budget": 5200,
+    "Priority": "High"
+  },
+  {
+    "Name": "Maya",
+    "Email": "maya@example.com",
+    "Source": "Referral",
+    "Budget": 5000,
+    "Priority": "Medium"
+  },
+  {
+    "Name": "Lior",
+    "Email": "lior@example.com",
+    "Source": "FB",
+    "Budget": 50,
+    "Priority": "Low"
+  },
+  {
+    "Name": "Eden",
+    "Email": "eden@example.com",
+    "Source": "Twitter",
+    "Budget": 9999,
+    "Priority": "High"
+  }
+]

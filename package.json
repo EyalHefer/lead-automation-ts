@@ -1,0 +1,23 @@
+{
+  "name": "ts-leads-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm i && echo Setup complete",
+    "start:csv": "ts-node main.ts --csv sample_leads.csv --dry-run",
+    "start:json": "ts-node main.ts --json '[{\"Name\":\"Dana\",\"Email\":\"d@x\",\"Source\":\"FB\",\"Budget\":6001}]' --dry-run"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "papaparse": "^5.4.1",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.6.3"
+  }
+}
